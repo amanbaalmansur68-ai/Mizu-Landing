@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sakura-pink: #FFC0CB;
+  --color-mizu-black: #000000;
+  --font-inter: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black font-inter antialiased;
+  }
+}
+
+@layer utilities {
+  .text-outline {
+    text-shadow:
+      -0.5px -0.5px 0 #000,
+      0.5px -0.5px 0 #000,
+      -0.5px 0.5px 0 #000,
+      0.5px 0.5px 0 #000;
+  }
+}
